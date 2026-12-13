@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" width="100%" height="100%">
+  <rect width="1200" height="620" rx="16" fill="#0F172A"/>
+  <rect x="24" y="24" width="1152" height="56" rx="10" fill="#1E293B"/>
+  <text x="48" y="59" font-family="Segoe UI, sans-serif" font-size="22" font-weight="700" fill="#F8FAFC">Smoking &amp; Health Analysis — Power BI Dashboard Preview</text>
+  <rect x="960" y="38" width="190" height="28" rx="14" fill="#0284C7"/>
+  <text x="1055" y="57" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="13" font-weight="600" fill="#FFFFFF">Clinical Risk Overview</text>
+  <!-- KPI Cards -->
+  <g transform="translate(24, 100)">
+    <rect width="270" height="110" rx="12" fill="#1E293B" stroke="#334155"/>
+    <text x="20" y="34" font-family="Segoe UI, sans-serif" font-size="14" fill="#94A3B8">Smoking Prevalence</text>
+    <text x="20" y="76" font-family="Segoe UI, sans-serif" font-size="32" font-weight="700" fill="#38BDF8">34.2%</text>
+    <text x="140" y="76" font-family="Segoe UI, sans-serif" font-size="13" fill="#34D399">Patient Cohort</text>
+  </g>
+  <g transform="translate(318, 100)">
+    <rect width="270" height="110" rx="12" fill="#1E293B" stroke="#334155"/>
+    <text x="20" y="34" font-family="Segoe UI, sans-serif" font-size="14" fill="#94A3B8">Avg Cholesterol (Smokers)</text>
+    <text x="20" y="76" font-family="Segoe UI, sans-serif" font-size="32" font-weight="700" fill="#818CF8">218 mg/dL</text>
+  </g>
+  <g transform="translate(612, 100)">
+    <rect width="270" height="110" rx="12" fill="#1E293B" stroke="#334155"/>
+    <text x="20" y="34" font-family="Segoe UI, sans-serif" font-size="14" fill="#94A3B8">Elevated Blood Pressure</text>
+    <text x="20" y="76" font-family="Segoe UI, sans-serif" font-size="32" font-weight="700" fill="#F472B6">41.8%</text>
+  </g>
+  <g transform="translate(906, 100)">
+    <rect width="270" height="110" rx="12" fill="#1E293B" stroke="#334155"/>
+    <text x="20" y="34" font-family="Segoe UI, sans-serif" font-size="14" fill="#94A3B8">High-Risk Age Group</text>
+    <text x="20" y="76" font-family="Segoe UI, sans-serif" font-size="32" font-weight="700" fill="#34D399">45–64 yrs</text>
+  </g>
+  <!-- Left Chart -->
+  <rect x="24" y="234" width="564" height="360" rx="12" fill="#1E293B" stroke="#334155"/>
+  <text x="48" y="272" font-family="Segoe UI, sans-serif" font-size="18" font-weight="600" fill="#F8FAFC">Health Risk Indicators by Smoking Status</text>
+  <rect x="70" y="420" width="60" height="130" rx="6" fill="#38BDF8"/>
+  <rect x="160" y="350" width="60" height="200" rx="6" fill="#818CF8"/>
+  <rect x="250" y="390" width="60" height="160" rx="6" fill="#34D399"/>
+  <rect x="340" y="320" width="60" height="230" rx="6" fill="#F472B6"/>
+  <rect x="430" y="370" width="60" height="180" rx="6" fill="#FBBF24"/>
+  <text x="70" y="575" font-family="Segoe UI, sans-serif" font-size="12" fill="#94A3B8">Non-Smoker</text>
+  <text x="165" y="575" font-family="Segoe UI, sans-serif" font-size="12" fill="#94A3B8">Former</text>
+  <text x="255" y="575" font-family="Segoe UI, sans-serif" font-size="12" fill="#94A3B8">Light</text>
+  <text x="340" y="575" font-family="Segoe UI, sans-serif" font-size="12" fill="#94A3B8">Moderate</text>
+  <text x="435" y="575" font-family="Segoe UI, sans-serif" font-size="12" fill="#94A3B8">Heavy</text>
+  <!-- Right Chart -->
+  <rect x="612" y="234" width="564" height="360" rx="12" fill="#1E293B" stroke="#334155"/>
+  <text x="636" y="272" font-family="Segoe UI, sans-serif" font-size="18" font-weight="600" fill="#F8FAFC">Cholesterol &amp; Blood Pressure Trend</text>
+  <polyline points="650,510 740,465 830,430 920,380 1010,350 1120,315" fill="none" stroke="#38BDF8" stroke-width="4" stroke-linecap="round"/>
+  <polyline points="650,530 740,500 830,475 920,440 1010,415 1120,390" fill="none" stroke="#F472B6" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="920" cy="380" r="6" fill="#38BDF8"/>
+  <circle cx="1120" cy="315" r="6" fill="#38BDF8"/>
+  <circle cx="920" cy="440" r="6" fill="#F472B6"/>
+  <circle cx="1120" cy="390" r="6" fill="#F472B6"/>
+</svg>
