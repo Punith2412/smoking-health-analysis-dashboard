@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B132B"/>
+      <stop offset="50%" stop-color="#1C2541"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#818CF8"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="320" rx="16" fill="url(#bg)"/>
+  <circle cx="1050" cy="70" r="140" fill="#38BDF8" opacity="0.08"/>
+  <circle cx="140" cy="270" r="110" fill="#818CF8" opacity="0.08"/>
+  <rect x="64" y="70" width="6" height="180" rx="3" fill="url(#accent)"/>
+  <text x="94" y="128" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="40" font-weight="700" fill="#F8FAFC">Smoking &amp; Health Analysis Dashboard</text>
+  <text x="94" y="172" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="20" fill="#94A3B8">Interactive Power BI Analytics on Patient Smoking Patterns, Cholesterol &amp; Blood Pressure</text>
+  <g transform="translate(94, 205)">
+    <rect width="140" height="34" rx="17" fill="#1E293B" stroke="#38BDF8" stroke-width="1.5"/>
+    <text x="70" y="22" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="14" font-weight="600" fill="#38BDF8">Power BI</text>
+    <rect x="156" width="165" height="34" rx="17" fill="#1E293B" stroke="#818CF8" stroke-width="1.5"/>
+    <text x="238" y="22" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="14" font-weight="600" fill="#818CF8">Health Analytics</text>
+    <rect x="337" width="165" height="34" rx="17" fill="#1E293B" stroke="#34D399" stroke-width="1.5"/>
+    <text x="419" y="22" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="14" font-weight="600" fill="#34D399">Patient Insights</text>
+  </g>
+</svg>
